@@ -117,7 +117,7 @@ def main():
 
     while True:
         print("\n===================================")
-        print("       PROJECT 2: PYTHON TOOLS")
+        print("       PYTHON TOOLS")
         print("===================================")
         print("1. Play Number Guessing Game")
         print("2. Count Words in a File")
